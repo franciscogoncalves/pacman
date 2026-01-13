@@ -1,0 +1,17 @@
+D:\Facu\TCC\Labirinto\Labirinto\bin\x86\Debug\Labirinto.exe
+D:\Facu\TCC\Labirinto\Labirinto\bin\x86\Debug\Labirinto.pdb
+D:\Facu\TCC\Labirinto\Labirinto\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\Facu\TCC\Labirinto\Labirinto\obj\x86\Debug\Microsoft.Xna.Framework.RuntimeProfile.txt
+D:\Facu\TCC\Labirinto\Labirinto\obj\x86\Debug\Labirinto.obj.x86.Debug.Microsoft.Xna.Framework.RuntimeProfile.txt
+D:\Facu\TCC\Labirinto\Labirinto\obj\x86\Debug\Labirinto.exe
+D:\Facu\TCC\Labirinto\Labirinto\obj\x86\Debug\Labirinto.pdb
+D:\Facu\TCC\Labirinto\Labirinto\bin\x86\Debug\Content\BarraH.xnb
+D:\Facu\TCC\Labirinto\Labirinto\bin\x86\Debug\Content\BarraV.xnb
+D:\Facu\TCC\Labirinto\Labirinto\bin\x86\Debug\Content\Bloco.xnb
+D:\Facu\TCC\Labirinto\Labirinto\bin\x86\Debug\Content\bloco2.xnb
+D:\Facu\TCC\Labirinto\Labirinto\bin\x86\Debug\Content\pacman.xnb
+D:\Facu\TCC\Labirinto\Labirinto\bin\x86\Debug\Content\fant1.xnb
+D:\Facu\TCC\Labirinto\Labirinto\bin\x86\Debug\Content\fant2.xnb
+D:\Facu\TCC\Labirinto\Labirinto\bin\x86\Debug\Content\fant3.xnb
+D:\Facu\TCC\Labirinto\Labirinto\bin\x86\Debug\Content\fant4.xnb
+D:\Facu\TCC\Labirinto\Labirinto\bin\x86\Debug\Content\perdeu.xnb
